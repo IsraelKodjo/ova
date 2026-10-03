@@ -1,0 +1,50 @@
+{
+  "name": "ova",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "node scripts/install-hooks.mjs",
+    "check": "node scripts/check.mjs",
+    "check:project": "node --import tsx scripts/check-project.mjs",
+    "check:secrets": "node scripts/check-secrets.mjs",
+    "check:services": "node --conditions=react-server --import tsx scripts/check-services.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --conditions=react-server --import tsx --test tests/*.test.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint src tests scripts",
+    "typecheck": "tsc --noEmit",
+    "contract": "node --import tsx scripts/export-contract.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.5.8",
+    "@types/node": "26.6.4",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.3.8",
+    "prettier": "3.9.9",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "yaml": "2.9.1"
+  },
+  "dependencies": {
+    "@supabase/ssr": "0.12.7",
+    "@supabase/supabase-js": "2.117.2",
+    "framer-motion": "^14.0.0",
+    "lucide-react": "^1.51.0",
+    "mp4box": "2.4.1",
+    "next": "16.3.8",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "server-only": "0.0.1",
+    "sharp": "0.35.5",
+    "zod": "4.6.5"
+  }
+}
