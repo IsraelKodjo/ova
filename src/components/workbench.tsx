@@ -75,14 +75,31 @@ export function Workbench(
         </div>
       )}
       <section className="production-heading">
-        <div>
+        <motion.div
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+        >
           <div className="eyebrow">
             PRODUCTION / {data ? `REVISION ${data.project.version}` : "CONCEPT"}
           </div>
-          <h1>{draft.title}</h1>
+          <h1
+            style={{
+              background: "linear-gradient(to right, #fff, #a1a1aa)",
+              WebkitBackgroundClip: "text",
+              WebkitTextFillColor: "transparent",
+            }}
+          >
+            {draft.title}
+          </h1>
           <p className="muted">{draft.context.message}</p>
-        </div>
-        <div className="heading-meta">
+        </motion.div>
+        <motion.div
+          initial={{ opacity: 0, scale: 0.9 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.5, delay: 0.1 }}
+          className="heading-meta"
+        >
           <span>{draft.context.target_duration_seconds}s</span>
           <span>9:16</span>
           <span>3 shots</span>
@@ -95,53 +112,79 @@ export function Workbench(
                   ? "Preview mode"
                   : "All changes saved"}
           </button>
-        </div>
+        </motion.div>
       </section>
       <div className="workspace-grid">
         <aside className="sidebar">
-          <div className="eyebrow">CREATIVE FOUNDATION</div>
-          <h2>
-            A world that stays
-            <br />
-            with your story.
-          </h2>
-          <p className="muted small">
-            Your character, product and visual rules are shared across all three shots.
-          </p>
-          <div className="reference-summary">
-            <span className="reference-icon">A</span>
-            <div>
-              <small>CHARACTER</small>
-              <strong>{draft.bible.character.name}</strong>
-              <span className="small muted">
-                {draft.bible.character.reference_asset_ids.length
-                  ? "Reference selected"
-                  : "Reference needed"}
-              </span>
+          <motion.div
+            initial={{ opacity: 0, x: -20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.6 }}
+          >
+            <div className="eyebrow">CREATIVE FOUNDATION</div>
+            <h2>
+              A world that stays
+              <br />
+              with your story.
+            </h2>
+            <p className="muted small">
+              Your character, product and visual rules are shared across all three shots.
+            </p>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, x: -20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.6, delay: 0.1 }}
+          >
+            <div className="reference-summary">
+              <span className="reference-icon">A</span>
+              <div>
+                <small>CHARACTER</small>
+                <strong>{draft.bible.character.name}</strong>
+                <span className="small muted">
+                  {draft.bible.character.reference_asset_ids.length
+                    ? "Reference selected"
+                    : "Reference needed"}
+                </span>
+              </div>
             </div>
-          </div>
-          <div className="reference-summary">
-            <span className="reference-icon bottle-icon">◒</span>
-            <div>
-              <small>PRODUCT</small>
-              <strong>{draft.bible.product.name}</strong>
-              <span className="small muted">
-                {draft.bible.product.reference_asset_ids.length
-                  ? "Reference selected"
-                  : "Reference needed"}
-              </span>
+            <div className="reference-summary">
+              <span className="reference-icon bottle-icon">◒</span>
+              <div>
+                <small>PRODUCT</small>
+                <strong>{draft.bible.product.name}</strong>
+                <span className="small muted">
+                  {draft.bible.product.reference_asset_ids.length
+                    ? "Reference selected"
+                    : "Reference needed"}
+                </span>
+              </div>
             </div>
-          </div>
-          <div className="palette">
-            {draft.bible.visual_style.palette.map((color, i) => (
-              <span key={i} style={{ backgroundColor: color }} title={color} />
-            ))}
-          </div>
-          <p className="small muted">{draft.bible.visual_style.lighting}</p>
-          <button className="quiet" onClick={() => setTab("bible")}>
-            Open Production Bible →
-          </button>
-          <div className="budget">
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, x: -20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+          >
+            <div className="palette">
+              {draft.bible.visual_style.palette.map((color, i) => (
+                <span key={i} style={{ backgroundColor: color }} title={color} />
+              ))}
+            </div>
+            <p className="small muted">{draft.bible.visual_style.lighting}</p>
+            <button className="quiet" onClick={() => setTab("bible")}>
+              Open Production Bible →
+            </button>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, x: -20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.6, delay: 0.3 }}
+            className="budget"
+          >
             <div className="eyebrow">SPRINT BUDGET</div>
             {data ? (
               <>
@@ -164,7 +207,7 @@ export function Workbench(
             ) : (
               <p className="small muted">$20 sprint limit. No generations in this sample.</p>
             )}
-          </div>
+          </motion.div>
         </aside>
         <section className="workspace">
           <nav className="tabs" aria-label="Production sections">

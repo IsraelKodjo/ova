@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "title": "NÉRÉ — After Rain",
+  "context": {
+    "brand": "NÉRÉ (fictional demo brand)",
+    "objective": "Introduce After Rain, a fictional premium fragrance, through a restrained cinematic portrait.",
+    "audience": "Design-conscious adults who appreciate sculptural objects and distinctive fragrance identities.",
+    "message": "After the rain, presence.",
+    "tone": "Quiet confidence, tactile luxury, warm human presence.",
+    "target_duration_seconds": 20
+  },
+  "bible": {
+    "character": {
+      "name": "Ama",
+      "description": "Fictional adult woman, approximately 28, dark brown skin, short natural hair, ivory tailored suit, small circular gold earrings. Keep the approved face, hair, clothing and proportions unchanged.",
+      "reference_asset_ids": []
+    },
+    "product": {
+      "name": "After Rain fragrance bottle",
+      "description": "Flattened oval smoked amber glass bottle, broad matte black cylindrical cap, thin brass collar, one central vertical brass line. No lettering. Preserve the approved bottle silhouette, cap, materials and proportions.",
+      "reference_asset_ids": []
+    },
+    "setting": "A contemporary mineral pavilion after rain. Wet basalt plinth, deep petrol shadows and a narrow beam of warm amber light. No change of location.",
+    "visual_style": {
+      "palette": ["#171B1C", "#F2EBDD", "#B97535", "#B59A62"],
+      "lighting": "Soft frontal fill keeps Ama recognizable. Warm grazing side light reveals amber glass and wet stone. Preserve light direction.",
+      "camera_language": "Restrained portrait and product photography, slow controlled moves, no rapid orbit, no extreme macro or depth of field that conceals the character.",
+      "aspect_ratio": "9:16"
+    },
+    "constraints": [
+      "Keep the same approved character and product recognizable in all three shots.",
+      "Preserve wardrobe, hairstyle, bottle geometry, cap, brass details and amber colour.",
+      "No new person, bottle, lettering, logo or watermark.",
+      "No spraying, opening the bottle, drinking or complex hand movements.",
+      "Use the approved start frame and keep the setting and lighting consistent."
+    ]
+  },
+  "shots": [
+    {
+      "position": 1,
+      "title": "Arrival",
+      "duration_seconds": 5,
+      "intent": "Introduce the person and fragrance together.",
+      "action": "Ama already holds the bottle at chest level and maintains a calm gaze toward the camera.",
+      "camera": "Slow forward movement from a waist-up portrait; keep face and bottle in frame.",
+      "motion_prompt": "A restrained slow push-in toward Ama, already holding the approved amber perfume bottle at chest level. Her face and the entire bottle remain clearly visible. Minimal natural breathing. A warm highlight travels subtly over the glass. Preserve the approved image composition and identity.",
+      "additional_constraints": ["Keep the bottle upright and the hand stable."],
+      "start_frame_asset_id": null
+    },
+    {
+      "position": 2,
+      "title": "Presence",
+      "duration_seconds": 10,
+      "intent": "Show a controlled human interaction while preserving the product's geometry.",
+      "action": "Ama presents the bottle slightly toward the camera, with a small movement from an already stable grip.",
+      "camera": "A very slow short lateral move from a three-quarter portrait; face and bottle stay readable.",
+      "motion_prompt": "From the approved three-quarter portrait, Ama presents the perfume bottle slightly toward the camera without rotating or opening it. A short, slow lateral camera move reveals the amber glass. Maintain her recognizable face, stable grip, ivory suit and the exact bottle silhouette. Keep movement small throughout.",
+      "additional_constraints": [
+        "The front brass line and black cap remain visible.",
+        "Do not change the grip or create additional fingers."
+      ],
+      "start_frame_asset_id": null
+    },
+    {
+      "position": 3,
+      "title": "Afterglow",
+      "duration_seconds": 5,
+      "intent": "Resolve the advertisement with a product hero composition that retains the character.",
+      "action": "The bottle is already on the wet basalt plinth. Ama remains immediately behind it, her face recognizable.",
+      "camera": "Nearly locked vertical frame with moderate depth of field; product foreground and character midground remain legible.",
+      "motion_prompt": "Hold the approved hero composition: the amber perfume bottle is already resting on wet basalt in the foreground, with Ama immediately behind it. Keep her face recognizable and the bottle sharply readable. Almost static camera, a subtle warm highlight and minimal natural breathing. Preserve the exact cap, glass shape and brass details.",
+      "additional_constraints": [
+        "Do not show a hand placing the bottle.",
+        "Do not blur the character into an anonymous silhouette."
+      ],
+      "start_frame_asset_id": null
+    }
+  ]
+}

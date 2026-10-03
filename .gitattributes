@@ -1,0 +1,7 @@
+* text=auto eol=lf
+hooks/* text eol=lf
+*.png binary
+*.jpg binary
+*.webp binary
+*.mp4 binary
+*.docx binary
